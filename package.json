@@ -1,0 +1,13 @@
+{
+  "name": "devhub-projeto-academico",
+  "version": "2.0.0",
+  "description": "DevHub - Portal de Projetos (Trabalho Prático 2) com JSON Server",
+  "scripts": {
+    "start": "json-server --watch db/db.json --static ./public --port 3000"
+  },
+  "author": "Wallace Gabriel Moreira da Silva",
+  "license": "ISC",
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}

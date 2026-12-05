@@ -1,0 +1,139 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "login": "admin",
+      "senha": "123",
+      "nome": "Administrador do Sistema",
+      "email": "admin@abc.com",
+      "admin": true
+    },
+    {
+      "id": 2,
+      "login": "user",
+      "senha": "123",
+      "nome": "Usuario Comum",
+      "email": "user@abc.com",
+      "admin": false
+    },
+    {
+      "login": "cevada",
+      "senha": "cevada",
+      "nome": "cevada",
+      "email": "cevada@cevada.com",
+      "admin": false,
+      "id": 3
+    }
+  ],
+  "projetos": [
+    {
+      "id": 1,
+      "titulo": "Sistema de Controle de Estoque (ValidaEstoque)",
+      "descricao": "Uma proposta de sistema para organizar produtos e acompanhar quantidades.",
+      "conteudo": "Este projeto que está sendo desenvolvido na universidade PUC Minas pelos alunos Ana Carolina, Henrique Pyramo, Lucas Leite, Michael de Oliveira, Prscilla Eduarda e Wallace Gabriel apresenta a ideia de um software para apoiar o controle de estoque. A proposta é reunir informações dos produtos em um só lugar, facilitar a consulta das quantidades disponíveis, ajudar no acompanhamento das movimentações, acompanhar a validade dos produtos e ser alertado ao produto chegar perto do vencimento. O sistema é voltado para pequenos comércios, lojas e pessoas que precisam organizar produtos de forma prática e eficiente.",
+      "categoria": "Sistemas",
+      "autor": "Wallace Gabriel Moreira da Silva",
+      "data": "2026-10-18",
+      "imagem": "images/ValidaEstoqueLogo.jpg",
+      "destaque": true,
+      "tecnologias": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "publico": "Pequenos comércios, lojas e pessoas que precisam organizar produtos.",
+      "objetivo": "Demonstrar como uma aplicação web pode ajudar a organizar informações de estoque.",
+      "recursos": [
+        "Organização de produtos",
+        "Consulta de quantidades",
+        "Acompanhamento de movimentações",
+        "Visualização de informações"
+      ],
+      "fotos": [
+        {
+          "titulo": "Tela Principal ValidaEstoque",
+          "imagem": "images/TelaPrincipal.png"
+        },
+        {
+          "titulo": "Tela de Login ValidaEstoque",
+          "imagem": "images/TelaLogin.png"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "titulo": "Portfólio de Desenvolvedor",
+      "descricao": "Página para apresentar projetos, conhecimentos e trajetória profissional.",
+      "conteudo": "O portfólio é uma página pessoal que reúne informações sobre o desenvolvedor. A proposta é apresentar sua trajetória, destacar conhecimentos técnicos e organizar projetos em uma vitrine digital de fácil navegação.",
+      "categoria": "Desenvolvimento Web",
+      "autor": "Wallace Gabriel Moreira da Silva",
+      "data": "2026-10-18",
+      "imagem": "images/portfolio.png",
+      "destaque": true,
+      "tecnologias": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Bootstrap"
+      ],
+      "publico": "Estudantes, profissionais iniciantes e desenvolvedores.",
+      "objetivo": "Apresentar o perfil profissional e facilitar o acesso aos trabalhos desenvolvidos.",
+      "recursos": [
+        "Apresentação pessoal",
+        "Seção de habilidades",
+        "Galeria de projetos",
+        "Links de contato"
+      ],
+      "fotos": [
+        {
+          "titulo": "Apresentação do perfil profissional",
+          "imagem": "images/portfolio-galeria.png"
+        },
+        {
+          "titulo": "Visualização do portfólio",
+          "imagem": "images/portfolio.png"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "titulo": "Calculadora Web",
+      "descricao": "Aplicação web para realizar operações matemáticas com interface responsiva e integração com uma API em C#.",
+      "conteudo": "A Calculadora Web foi desenvolvida como prática de programação e desenvolvimento web. O projeto utiliza C# e ASP.NET Core no back-end para disponibilizar uma API responsável pelos cálculos, enquanto HTML, CSS e JavaScript compõem a interface e controlam a interação com os botões. A comunicação entre a página e o servidor é realizada por meio de requisições fetch().",
+      "categoria": "Desenvolvimento Web",
+      "autor": "Wallace Gabriel Moreira da Silva",
+      "data": null,
+      "imagem": "images/calculadora.png",
+      "destaque": true,
+      "tecnologias": [
+        "C#",
+        "ASP.NET Core",
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "publico": "Pessoas que precisam realizar operações matemáticas básicas e estudantes interessados em desenvolvimento web.",
+      "objetivo": "Praticar a criação de uma aplicação web integrada a uma API, conectando a interface do usuário à lógica de cálculo no servidor.",
+      "recursos": [
+        "Adição, subtração, multiplicação e divisão",
+        "Entrada de números inteiros e decimais",
+        "Limpeza dos valores e alteração de sinal",
+        "Cálculo de porcentagem e exclusão do último dígito",
+        "Tratamento de divisão por zero",
+        "Comunicação com API desenvolvida em C#"
+      ],
+      "repositorio": "https://github.com/DEVWGMS/CalculadoraSimples",
+      "fotos": [
+        {
+          "titulo": "Interface da Calculadora Web",
+          "imagem": "images/Calc.png"
+        },
+        {
+          "titulo": "Visualização da interface em tela estreita",
+          "imagem": "images/calculadora-mobile.png"
+        }
+      ]
+    }
+  ],
+  "favoritos": []
+}
